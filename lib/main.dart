@@ -24,7 +24,7 @@ import 'package:wakelock_plus/wakelock_plus.dart';
 // ==========================================================================
 
 /// Alamat halaman dashboard-mobile sekolah ini.
-const String kUrlMobile = 'https://kkmp-harmul.id/smpm27/dashboard-mobile';
+const String kUrlMobile = 'https://smpmuh27.sch.id/dashboard-mobile';
 
 /// Nama channel untuk kontrol keamanan native (FLAG_SECURE, Lock Task).
 /// Harus sama dengan applicationId di android/app/build.gradle.kts.
