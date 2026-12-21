@@ -13,12 +13,12 @@ import 'package:wakelock_plus/wakelock_plus.dart';
 // ==========================================================================
 //  KONFIGURASI SEKOLAH  --  SATU-SATUNYA BAGIAN YANG BOLEH BEDA
 // ==========================================================================
-//  ATURAN WAJIB (sama untuk flutter-smpm27, flutter-smkm11, flutter-sdm49):
+//  ATURAN WAJIB (sama untuk flutter-smpmuh27, flutter-smkm11, flutter-sdm49):
 //  file ini harus IDENTIK di ketiga folder. Kalau ada perbaikan di satu
 //  sekolah, salin PERSIS ke dua yang lain supaya isinya tetap seragam.
 //
 //  Yang HANYA boleh berbeda adalah 3 nilai di bawah ini + nama class App
-//  (SMPM27App / SMKM11App / SDM49App).
+//  (SMPMUH27App / SMKM11App / SDM49App).
 //
 //  Jangan menambah fitur di satu folder saja -- selalu ketiganya.
 // ==========================================================================
@@ -61,7 +61,7 @@ void main() async {
 //  sehingga tetap terkirim saat aplikasi dibuka lagi.
 //
 //  Yang TIDAK boleh dilakukan di sini: membuat cookie palsu sendiri
-//  (mis. "smpm27_persistent") -- server tidak mengenalnya, jadi tidak
+//  (mis. "smpmuh27_persistent") -- server tidak mengenalnya, jadi tidak
 //  ada efek apa pun selain memberi rasa aman yang keliru.
 //
 //  Yang tetap dijaga di bawah (initialSettings):
@@ -87,11 +87,11 @@ void main() async {
     debugPrint("Permission error: $e");
   }
 
-  runApp(const SMPM27App());
+  runApp(const SMPMUH27App());
 }
 
-class SMPM27App extends StatelessWidget {
-  const SMPM27App({super.key});
+class SMPMUH27App extends StatelessWidget {
+  const SMPMUH27App({super.key});
 
   @override
   Widget build(BuildContext context) {

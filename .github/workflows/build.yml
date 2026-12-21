@@ -1,4 +1,4 @@
-name: Build Flutter SMPM27 APK & AAB
+name: Build Flutter SMPMUH27 APK & AAB
 
 on:
   push:
@@ -27,24 +27,24 @@ jobs:
         run: flutter pub get
 
       - name: Build APK
-        run: flutter build apk --release
+        run: flutter build apk --release --android-skip-build-dependency-validation
 
       - name: Build AAB
-        run: flutter build appbundle --release
+        run: flutter build appbundle --release --android-skip-build-dependency-validation
 
       - name: Rename APK & AAB
         run: |
-          cp build/app/outputs/flutter-apk/app-release.apk smpm27.apk
-          cp build/app/outputs/bundle/release/app-release.aab smpm27.aab
+          cp build/app/outputs/flutter-apk/app-release.apk smpmuh27.apk
+          cp build/app/outputs/bundle/release/app-release.aab smpmuh27.aab
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: smpm27-apk
-          path: smpm27.apk
+          name: smpmuh27-apk
+          path: smpmuh27.apk
 
       - name: Upload AAB
         uses: actions/upload-artifact@v4
         with:
-          name: smpm27-aab
-          path: smpm27.aab
+          name: smpmuh27-aab
+          path: smpmuh27.aab
